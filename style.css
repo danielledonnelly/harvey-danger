@@ -1,0 +1,141 @@
+:root {
+  --white: #FAF8F4;
+  --black: #020502;
+
+  --brown: #805B4D;
+  --orange: #F49D48;
+  --yellow: #EAC543;
+  --green: #7EAC48;
+  --mint: #85C397;
+  --blue: #5685AC;
+  --navy: #29366C;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Verdana, Arial, sans-serif;
+  background: var(--black);
+  color: var(--white);
+}
+
+header {
+  background: var(--orange);
+  color: var(--black);
+  padding: 2rem;
+  text-align: center;
+  border-bottom: 6px solid var(--brown);
+}
+
+.container {
+  display: flex;
+  min-height: 100vh;
+}
+
+aside {
+  width: 250px;
+  background: #13141b;
+  padding: 1rem;
+  border-right: 4px solid var(--blue);
+}
+
+aside h2 {
+  margin-top: 0;
+}
+
+aside ul {
+  list-style: square;
+  padding-left: 20px;
+}
+
+.album-list {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 1.5rem;
+}
+
+.album-list li {
+  margin-bottom: 1rem;
+}
+
+.album-list a {
+  display: grid;
+  grid-template-columns: 60px 1fr;
+  gap: 0.75rem;
+  align-items: center;
+  color: var(--white);
+  text-decoration: none;
+}
+
+.album-list a:hover {
+  color: var(--orange);
+}
+
+.album-thumb {
+  width: 60px;
+  height: 60px;
+  object-fit: cover;
+  border: 1px solid var(--blue);
+  border-radius: 0;
+  background: #11131A;
+}
+
+aside a {
+  color: var(--white);
+  text-decoration: none;
+}
+
+aside a:hover {
+  color: var(--orange);
+}
+
+main {
+  flex: 1;
+  padding: 2rem;
+}
+
+.album {
+  background: #181A24;
+  border: 3px solid var(--blue);
+  margin-bottom: 2rem;
+  padding: 1rem;
+}
+
+.album-media {
+  margin: 0 0 1rem;
+}
+
+.album-cover {
+  width: 100%;
+  max-width: 280px;
+  border-radius: 10px;
+  border: 1px solid var(--blue);
+  display: block;
+}
+
+.album h2 {
+  margin-top: 0;
+  color: var(--yellow);
+}
+
+.song {
+  margin-top: 1rem;
+  padding: 1rem;
+  background: #11131A;
+  border-left: 6px solid var(--orange);
+}
+
+.song h3 {
+  margin-top: 0;
+  color: var(--green);
+}
+
+footer {
+  text-align: center;
+  padding: 1rem;
+  background: #13141b;
+  border-top: 4px solid var(--blue);
+}
